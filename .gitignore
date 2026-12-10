@@ -1,0 +1,23 @@
+*.iml
+*.jks
+*.keystore
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Local secrets — never commit.
+.env
+# Android build outputs (APK is distributed via GitHub releases, not the repo).
+*.apk
+*.aab
+app/build/
